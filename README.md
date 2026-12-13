@@ -15,7 +15,7 @@ El análisis se realizó a partir de un conjunto de datos relacional proveniente
 - **Modelado de Datos:** diseño de un esquema estrella (*Star Schema*) con relaciones 1:varios entre tablas de hechos y dimensiones, además de jerarquías de fechas.
 - **DAX :** creación de medidas (`Ventas Totales`, `Ingresos Totales`, `Ganancias Totales`).
 - **Visualización Interactiva:** tarjetas de KPIs con tendencias mensuales, gráficos de barras y segmentadores por ubicación.
-- **Diseño+(PowerPoint):** diseño de fondo personalizado (tarjetas, contenedores y jerarquía visual) exportado como lienzo para mejorar la legibilidad del dashboard en Power BI.
+- **Diseño (PowerPoint):** diseño de fondo (tarjetas, contenedores y jerarquía visual) exportado como lienzo para mejorar la legibilidad del dashboard en Power BI.
 
 ## Capturas del Proyecto
 
