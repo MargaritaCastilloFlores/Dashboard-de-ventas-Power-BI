@@ -26,12 +26,12 @@ El análisis se realizó a partir de un conjunto de datos relacional proveniente
 <img src="dashboard_cdmx_dic.png" alt="Reporte de KPIs Maven Toys - Sucursales en CDMX Diciembre 2022" width="800">
 
 ## Principales Insights
-A partir del análisis visual del periodo comprendido entre **enero de 2022 y julio de 2023**, se identificaron los siguientes hallazgos clave:
+A partir del análisis visual del periodo comprendido entre **enero de 2022 y julio de 2023**, se identificaron los siguientes puntos:
 
-1. **Cierre del último mes (julio de 2023):** En el corte más reciente del periodo, la cadena registró **41,830 órdenes**, **$658,194 USD** en ingresos y **$180,445 USD** en ganancias, alcanzando un **margen de ganancia neto del 27.42%**.
-2. **Estacionalidad y picos de venta:** El mes con mayor desempeño comercial en todo el histórico fue **marzo de 2023**, con **$883,516 USD** en ingresos y **$231,909 USD** en ganancias; en contraste, **agosto de 2022** presentó el punto más bajo con **$489,423 USD** en ingresos.
-3. **Productos estrella:** Los artículos con mayor demanda en volumen de ventas fueron **Colorbuds**, **Deck of Cards**, **PlayDoh Can**, **Barrel O' Slime** y **Action Figure**.
-4. **Rendimiento geográfico:** En el cierre mensual analizado, **Monterrey** lideró las ventas con **$64,180 USD** en ingresos (**$17,693 USD** de ganancia), mientras que **La Paz** registró el menor volumen con **$9,234 USD** en ingresos (**$2,658 USD** de ganancia), señalando una oportunidad para reforzar estrategias de publicidad en las sucursales con menor número de ventas.
+1. **Cierre del último mes (julio de 2023):** En el corte más reciente del periodo, la cadena registró 41,830 órdenes, $658,194 USD en ingresos y $180,445 USD en ganancias, alcanzando un margen de ganancia neto del 27.42%.
+2. **Estacionalidad y picos de venta:** El mes con mayor desempeño comercial en todo el histórico fue marzo de 2023, con $883,516 USD en ingresos y $231,909 USD en ganancias; en contraste, agosto de 2022 presentó el punto más bajo con $489,423 USD en ingresos.
+3. **Productos estrella:** Los artículos con mayor demanda en volumen de ventas fueron Colorbuds, Deck of Cards, PlayDoh Can, Barrel O' Slime y Action Figure.
+4. **Rendimiento geográfico:** En el cierre mensual analizado, Monterrey lideró las ventas con $64,180 USD en ingresos ($17,693 USD de ganancia), mientras que La Paz registró el menor volumen con $9,234 USD en ingresos ($2,658 USD de ganancia), señalando una oportunidad para reforzar estrategias de publicidad en las sucursales con menor número de ventas.
    
 ## Fuente de Datos
 - **Dataset:** *Toy Store KPI Report* — Proyecto guiado de [Maven Analytics](https://www.mavenanalytics.io/).
