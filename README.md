@@ -18,7 +18,11 @@ El análisis se realizó a partir de un conjunto de datos relacional proveniente
 
 ## Capturas del Proyecto
 
-<img src="dashboard_powerbi.png" alt="Reporte de KPIs Maven Toys - Power BI" width="800">
+### Vista General (Todas las sucursales)
+<img src="dashboard_general.png" alt="Reporte de KPIs Maven Toys - Vista General de Todas las Sucursales" width="800">
+
+### Vista Filtrada (Sucursales CDMX — Diciembre 2022)
+<img src="dashboard_cdmx_dic.png" alt="Reporte de KPIs Maven Toys - Sucursales en CDMX Diciembre 2022" width="800">
 
 ## Fuente de Datos
 - **Dataset:** *Toy Store KPI Report* — Proyecto guiado de [Maven Analytics](https://www.mavenanalytics.io/).
